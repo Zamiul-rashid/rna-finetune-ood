@@ -1,0 +1,25 @@
+dataset,split,split_name,subset,n_split,n,frac,n_families_split,n_families,frac_families
+bprna,test_id,TS0,none_ernierna,1305,97,0.0743295019157088,,,
+bprna,test_id,TS0,none_rinalmo,1305,6,0.004597701149425287,,,
+bprna,test_id,TS0,none_both,1305,6,0.004597701149425287,,,
+bprna,test_id,TS0,unexposed_primary_both,1305,8,0.006130268199233717,,,
+bprna,test_ood,bpRNA-new,none_ernierna,5401,75,0.01388631734863914,,,
+bprna,test_ood,bpRNA-new,none_rinalmo,5401,0,0.0,,,
+bprna,test_ood,bpRNA-new,none_both,5401,0,0.0,,,
+bprna,test_ood,bpRNA-new,unexposed_primary_both,5401,1,0.00018515089798185522,,,
+chanrg,test_id,CHANRG Test,none_ernierna,13213,2548,0.1928403844698403,768,395,0.5143229166666666
+chanrg,test_id,CHANRG Test,none_rinalmo,13213,2126,0.1609021418300159,768,364,0.4739583333333333
+chanrg,test_id,CHANRG Test,none_both,13213,2126,0.1609021418300159,768,364,0.4739583333333333
+chanrg,test_id,CHANRG Test,unexposed_primary_both,13213,6206,0.46968894270793915,768,556,0.7239583333333334
+chanrg,test_genA,GenA,none_ernierna,12326,4391,0.3562388447184813,250,155,0.62
+chanrg,test_genA,GenA,none_rinalmo,12326,3005,0.24379360700957325,250,133,0.532
+chanrg,test_genA,GenA,none_both,12326,3005,0.24379360700957325,250,133,0.532
+chanrg,test_genA,GenA,unexposed_primary_both,12326,6304,0.5114392341392179,250,154,0.616
+chanrg,test_genC,GenC,none_ernierna,4424,1392,0.31464737793851716,44,33,0.75
+chanrg,test_genC,GenC,none_rinalmo,4424,642,0.14511754068716093,44,28,0.6363636363636364
+chanrg,test_genC,GenC,none_both,4424,642,0.14511754068716093,44,28,0.6363636363636364
+chanrg,test_genC,GenC,unexposed_primary_both,4424,2009,0.4541139240506329,44,35,0.7954545454545454
+chanrg,test_genF,GenF,none_ernierna,1797,98,0.054535336672231496,10,8,0.8
+chanrg,test_genF,GenF,none_rinalmo,1797,77,0.04284919309961046,10,7,0.7
+chanrg,test_genF,GenF,none_both,1797,77,0.04284919309961046,10,7,0.7
+chanrg,test_genF,GenF,unexposed_primary_both,1797,802,0.44629938786867,10,8,0.8

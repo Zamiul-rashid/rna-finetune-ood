@@ -1,0 +1,25 @@
+dataset,n_flagged_dropped,model,role,measure,n_runs,rho_partial,p_perm,rho_retention,p_perm_retention
+bprna,0,ernierna,primary,val:drift_mean,13,0.9329869087662259,9.999000099990002e-05,-0.8791208791208793,0.00029997000299970003
+bprna,3,rinalmo-mega,primary,val:drift_mean,10,0.8390823912222564,0.0047995200479952005,-0.8545454545454545,0.0026997300269973002
+bprna,0,rinalmo-micro,primary,val:drift_mean,5,nan,9.999000099990002e-05,-0.9,0.0842915708429157
+bprna,0,rnaernie,primary,val:drift_mean,15,0.15581573387665984,0.6161383861613838,-0.6285714285714286,0.014498550144985502
+bprna,0,rnafm,primary,val:drift_mean,15,0.8331476367939159,0.00029997000299970003,-0.5535714285714286,0.031996800319968
+bprna,1,structrfm,primary,val:drift_mean,14,0.5923891875048688,0.0382961703829617,-0.8417582417582418,0.00019998000199980003
+bprna,0,ernierna,robustness check of the primary test (kNN drift; not pre-registered),val:knn_drift_mean,13,0.9597038309955976,9.999000099990002e-05,-0.9395604395604397,9.999000099990002e-05
+bprna,3,rinalmo-mega,robustness check of the primary test (kNN drift; not pre-registered),val:knn_drift_mean,10,0.64077533778205,0.06579342065793421,-0.7333333333333333,0.0183981601839816
+bprna,0,rinalmo-micro,robustness check of the primary test (kNN drift; not pre-registered),val:knn_drift_mean,5,nan,9.999000099990002e-05,-0.9,0.0842915708429157
+bprna,0,rnaernie,robustness check of the primary test (kNN drift; not pre-registered),val:knn_drift_mean,15,0.2657161002830149,0.35906409359064095,-0.75,0.0020997900209979003
+bprna,0,rnafm,robustness check of the primary test (kNN drift; not pre-registered),val:knn_drift_mean,15,0.8084694858932133,0.00039996000399960006,-0.5964285714285714,0.019498050194980503
+bprna,1,structrfm,robustness check of the primary test (kNN drift; not pre-registered),val:knn_drift_mean,14,0.6347102302044472,0.0240975902409759,-0.8593406593406595,9.999000099990002e-05
+chanrg,0,ernierna,primary,val:drift_mean,13,0.7077744884383511,0.005699430056994301,-0.7857142857142857,0.0026997300269973002
+chanrg,2,rinalmo-mega,primary,val:drift_mean,11,0.14036467136348066,0.6919308069193081,-0.2181818181818182,0.5152484751524847
+chanrg,0,rinalmo-micro,primary,val:drift_mean,13,0.19042714328992466,0.5405459454054594,-0.620879120879121,0.0268973102689731
+chanrg,0,rnaernie,primary,val:drift_mean,13,0.523930033204028,0.07939206079392061,-0.8351648351648353,0.0006999300069993001
+chanrg,0,rnafm,primary,val:drift_mean,13,0.36053550493581604,0.24717528247175283,-0.2307692307692307,0.4490550944905509
+chanrg,0,structrfm,primary,val:drift_mean,13,0.6025591632720809,0.0400959904009599,-0.8021978021978022,0.0012998700129987
+chanrg,0,ernierna,robustness check of the primary test (kNN drift; not pre-registered),val:knn_drift_mean,13,0.7945591539773034,0.0016998300169983002,-0.857142857142857,0.00029997000299970003
+chanrg,2,rinalmo-mega,robustness check of the primary test (kNN drift; not pre-registered),val:knn_drift_mean,11,-0.014412739573990986,0.9679032096790321,-0.09999999999999998,0.7772222777722227
+chanrg,0,rinalmo-micro,robustness check of the primary test (kNN drift; not pre-registered),val:knn_drift_mean,13,0.2866412155141324,0.35766423357664234,-0.67032967032967,0.0143985601439856
+chanrg,0,rnaernie,robustness check of the primary test (kNN drift; not pre-registered),val:knn_drift_mean,13,0.62657294605993,0.029997000299970003,-0.8846153846153848,9.999000099990002e-05
+chanrg,0,rnafm,robustness check of the primary test (kNN drift; not pre-registered),val:knn_drift_mean,13,0.43569059852752545,0.15648435156484353,-0.25824175824175816,0.39686031396860316
+chanrg,0,structrfm,robustness check of the primary test (kNN drift; not pre-registered),val:knn_drift_mean,13,0.7341899924007583,0.0065993400659934,-0.8681318681318682,0.00029997000299970003

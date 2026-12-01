@@ -4,6 +4,5 @@ __pycache__/
 rna/.venv/
 rna/cache/
 rna/data/
-rna/results/
 rna/bin/
 *.safetensors

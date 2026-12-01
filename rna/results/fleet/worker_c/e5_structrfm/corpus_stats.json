@@ -1,0 +1,22 @@
+{
+ "corpus": "/workers/worker_c/e5_structrfm/corpus/RNAcentral_512_SS_connects.csv",
+ "chunks": [
+  {
+   "chunk": 0,
+   "records": 7000000,
+   "residues": 2036223192
+  },
+  {
+   "chunk": 1,
+   "records": 7200000,
+   "residues": 2031299051
+  },
+  {
+   "chunk": 2,
+   "records": 7277078,
+   "residues": 1993810152
+  }
+ ],
+ "records": 21477078,
+ "residues": 6061332395
+}

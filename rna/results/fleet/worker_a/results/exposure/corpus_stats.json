@@ -1,0 +1,202 @@
+{
+ "chunks": [
+  {
+   "chunk": 0,
+   "records": 1592766,
+   "residues": 1043818124,
+   "kinds": {
+    "rnacentral22": 1592766
+   },
+   "records_ernierna": 1228314,
+   "records_rinalmo": 1592276
+  },
+  {
+   "chunk": 1,
+   "records": 1592790,
+   "residues": 1041207598,
+   "kinds": {
+    "rnacentral22": 1592790
+   },
+   "records_ernierna": 1228172,
+   "records_rinalmo": 1592251
+  },
+  {
+   "chunk": 2,
+   "records": 1592709,
+   "residues": 1042687726,
+   "kinds": {
+    "rnacentral22": 1592709
+   },
+   "records_ernierna": 1229274,
+   "records_rinalmo": 1592201
+  },
+  {
+   "chunk": 3,
+   "records": 1592675,
+   "residues": 1040967780,
+   "kinds": {
+    "rnacentral22": 1592675
+   },
+   "records_ernierna": 1229354,
+   "records_rinalmo": 1592222
+  },
+  {
+   "chunk": 4,
+   "records": 1592665,
+   "residues": 1041215463,
+   "kinds": {
+    "rnacentral22": 1592665
+   },
+   "records_ernierna": 1229028,
+   "records_rinalmo": 1592181
+  },
+  {
+   "chunk": 5,
+   "records": 1592645,
+   "residues": 1040781942,
+   "kinds": {
+    "rnacentral22": 1592645
+   },
+   "records_ernierna": 1229227,
+   "records_rinalmo": 1592154
+  },
+  {
+   "chunk": 6,
+   "records": 1592726,
+   "residues": 1042158435,
+   "kinds": {
+    "rnacentral22": 1592726
+   },
+   "records_ernierna": 1228713,
+   "records_rinalmo": 1592243
+  },
+  {
+   "chunk": 7,
+   "records": 1592616,
+   "residues": 1042110014,
+   "kinds": {
+    "rnacentral22": 1592616
+   },
+   "records_ernierna": 1229125,
+   "records_rinalmo": 1592145
+  },
+  {
+   "chunk": 8,
+   "records": 1592656,
+   "residues": 1042840714,
+   "kinds": {
+    "rnacentral22": 1592656
+   },
+   "records_ernierna": 1228711,
+   "records_rinalmo": 1592174
+  },
+  {
+   "chunk": 9,
+   "records": 1592737,
+   "residues": 1041030622,
+   "kinds": {
+    "rnacentral22": 1592737
+   },
+   "records_ernierna": 1229311,
+   "records_rinalmo": 1592275
+  },
+  {
+   "chunk": 10,
+   "records": 1592762,
+   "residues": 1040534236,
+   "kinds": {
+    "rnacentral22": 1592762
+   },
+   "records_ernierna": 1229889,
+   "records_rinalmo": 1592266
+  },
+  {
+   "chunk": 11,
+   "records": 1592813,
+   "residues": 1042335624,
+   "kinds": {
+    "rnacentral22": 1592813
+   },
+   "records_ernierna": 1228455,
+   "records_rinalmo": 1592300
+  },
+  {
+   "chunk": 12,
+   "records": 1592672,
+   "residues": 1041376407,
+   "kinds": {
+    "rnacentral22": 1592672
+   },
+   "records_ernierna": 1229492,
+   "records_rinalmo": 1592170
+  },
+  {
+   "chunk": 13,
+   "records": 1592721,
+   "residues": 1041748678,
+   "kinds": {
+    "rnacentral22": 1592721
+   },
+   "records_ernierna": 1229424,
+   "records_rinalmo": 1592275
+  },
+  {
+   "chunk": 14,
+   "records": 1592823,
+   "residues": 1042720077,
+   "kinds": {
+    "rnacentral22": 1592823
+   },
+   "records_ernierna": 1228198,
+   "records_rinalmo": 1592349
+  },
+  {
+   "chunk": 15,
+   "records": 1592735,
+   "residues": 1041907219,
+   "kinds": {
+    "rnacentral22": 1592735
+   },
+   "records_ernierna": 1228213,
+   "records_rinalmo": 1592293
+  },
+  {
+   "chunk": 16,
+   "records": 1592722,
+   "residues": 1040410187,
+   "kinds": {
+    "rnacentral22": 1592722
+   },
+   "records_ernierna": 1230319,
+   "records_rinalmo": 1592216
+  },
+  {
+   "chunk": 17,
+   "records": 1592625,
+   "residues": 1041462678,
+   "kinds": {
+    "rnacentral22": 1592625
+   },
+   "records_ernierna": 1229125,
+   "records_rinalmo": 1592148
+  },
+  {
+   "chunk": 18,
+   "records": 1672448,
+   "residues": 945515228,
+   "kinds": {
+    "rnacentral22": 1385298,
+    "rnacentral21_only": 0,
+    "rfam": 287150
+   },
+   "records_ernierna": 1069181,
+   "records_rinalmo": 1672025
+  }
+ ],
+ "records": {
+  "rnacentral22": 30054156,
+  "rnacentral21_only": 0,
+  "rfam": 287150
+ },
+ "residues": 19696828752
+}

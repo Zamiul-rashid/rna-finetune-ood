@@ -1,0 +1,206 @@
+dataset,run,linked,source,moved,n_copies,gpu_name,f1_check_exact,max_abs_split_f1_diff
+bprna,ernierna__lp_ft__lr0.0001__s0,True,fleet/worker_d/results/from_worker_e/pilot/auprc/ernierna__lp_ft__lr0.0001__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.000252254268336749
+bprna,ernierna__lp_ft__lr0.0001__s1,True,fleet/worker_c/results/from_worker_e/pilot/auprc/ernierna__lp_ft__lr0.0001__s1.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00024488898759800204
+bprna,ernierna__lp_ft__lr0.0001__s2,True,fleet/worker_d/results/from_worker_e/pilot/auprc/ernierna__lp_ft__lr0.0001__s2.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00034412940183259355
+bprna,ernierna__lp_ft__lr1e-05__s0,True,fleet/worker_c/results/from_worker_e/pilot/auprc/ernierna__lp_ft__lr1e-05__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0001969814471949327
+bprna,ernierna__lp_ft__lr3e-05__s0,True,fleet/worker_c/results/from_worker_e/pilot/auprc/ernierna__lp_ft__lr3e-05__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00036792917523698065
+bprna,rinalmo-mega__lora_r4__lr0.0001__s0,True,fleet/worker_c/results/from_worker_e/pilot/auprc/rinalmo-mega__lora_r4__lr0.0001__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00023573813119975862
+bprna,rinalmo-mega__lora_r4__lr0.0003__s0,True,fleet/worker_c/results/from_worker_e/pilot/auprc/rinalmo-mega__lora_r4__lr0.0003__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00023467452318259863
+bprna,rinalmo-mega__lora_r4__lr0.0003__s1,True,fleet/worker_d/results/from_worker_e/pilot/auprc/rinalmo-mega__lora_r4__lr0.0003__s1.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0003671544393535342
+bprna,rinalmo-mega__lora_r4__lr0.0003__s2,True,fleet/worker_c/results/from_worker_e/pilot/auprc/rinalmo-mega__lora_r4__lr0.0003__s2.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0004976735057261594
+bprna,rinalmo-mega__lora_r4__lr0.001__s0,True,fleet/worker_d/results/from_worker_e/pilot/auprc/rinalmo-mega__lora_r4__lr0.001__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00016551739571712965
+bprna,rinalmo-mega__lora_r64__lr0.0001__s0,True,fleet/worker_d/results/pilot/auprc/rinalmo-mega__lora_r64__lr0.0001__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rinalmo-mega__lora_r64__lr0.0001__s1,True,fleet/worker_d/results/pilot/auprc/rinalmo-mega__lora_r64__lr0.0001__s1.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rinalmo-mega__lora_r64__lr0.0001__s2,True,fleet/worker_d/results/pilot/auprc/rinalmo-mega__lora_r64__lr0.0001__s2.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rinalmo-mega__lora_r64__lr0.0003__s0,True,fleet/worker_d/results/pilot/auprc/rinalmo-mega__lora_r64__lr0.0003__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rinalmo-mega__lora_r64__lr0.001__s0,True,fleet/worker_d/results/pilot/auprc/rinalmo-mega__lora_r64__lr0.001__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rinalmo-mega__lp_ft__lr0.0001__s0,True,fleet/worker_c/results/pilot/auprc/rinalmo-mega__lp_ft__lr0.0001__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rinalmo-mega__lp_ft__lr0.0001__s1,True,fleet/worker_c/results/pilot/auprc/rinalmo-mega__lp_ft__lr0.0001__s1.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rinalmo-mega__lp_ft__lr0.0001__s2,True,fleet/worker_c/results/pilot/auprc/rinalmo-mega__lp_ft__lr0.0001__s2.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rinalmo-mega__lp_ft__lr1e-05__s0,True,fleet/worker_c/results/pilot/auprc/rinalmo-mega__lp_ft__lr1e-05__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rinalmo-mega__lp_ft__lr3e-05__s0,True,fleet/worker_c/results/pilot/auprc/rinalmo-mega__lp_ft__lr3e-05__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rinalmo-micro__lp_ft__lr0.0001__s0,True,fleet/worker_c/results/from_worker_a/worker_b/pilot/auprc/rinalmo-micro__lp_ft__lr0.0001__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00020509841033755638
+bprna,rinalmo-micro__lp_ft__lr0.0001__s1,True,fleet/worker_d/results/from_worker_a/worker_b/pilot/auprc/rinalmo-micro__lp_ft__lr0.0001__s1.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0002698756428142768
+bprna,rinalmo-micro__lp_ft__lr0.0001__s2,True,fleet/worker_e/results/from_worker_a/worker_b/pilot/auprc/rinalmo-micro__lp_ft__lr0.0001__s2.auprc.json,True,1,NVIDIA GeForce RTX 3080 Ti,False,0.00020695692149752531
+bprna,rinalmo-micro__lp_ft__lr1e-05__s0,True,fleet/worker_e/results/from_worker_a/worker_b/pilot/auprc/rinalmo-micro__lp_ft__lr1e-05__s0.auprc.json,True,1,NVIDIA GeForce RTX 3080 Ti,False,4.332514346921945e-05
+bprna,rinalmo-micro__lp_ft__lr3e-05__s0,True,fleet/worker_e/results/from_worker_a/worker_b/pilot/auprc/rinalmo-micro__lp_ft__lr3e-05__s0.auprc.json,True,1,NVIDIA GeForce RTX 3080 Ti,False,0.000245140501884511
+bprna,rnaernie__full__lr0.0001__s0,True,fleet/worker_c/results/pilot/auprc/rnaernie__full__lr0.0001__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rnaernie__full__lr0.0001__s1,True,fleet/worker_c/results/pilot/auprc/rnaernie__full__lr0.0001__s1.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rnaernie__full__lr0.0001__s2,True,fleet/worker_c/results/pilot/auprc/rnaernie__full__lr0.0001__s2.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rnaernie__full__lr1e-05__s0,True,fleet/worker_d/results/pilot/auprc/rnaernie__full__lr1e-05__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rnaernie__full__lr3e-05__s0,True,fleet/worker_c/results/pilot/auprc/rnaernie__full__lr3e-05__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rnaernie__lora__lr0.0001__s0,True,fleet/worker_c/results/from_worker_e/pilot/auprc/rnaernie__lora__lr0.0001__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0003588512541484734
+bprna,rnaernie__lora__lr0.0003__s0,True,fleet/worker_c/results/from_worker_a/worker_b/pilot/auprc/rnaernie__lora__lr0.0003__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0002181932500112671
+bprna,rnaernie__lora__lr0.0003__s1,True,fleet/worker_d/results/from_worker_a/worker_b/pilot/auprc/rnaernie__lora__lr0.0003__s1.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00041433348844271967
+bprna,rnaernie__lora__lr0.0003__s2,True,fleet/worker_e/results/from_worker_a/worker_b/pilot/auprc/rnaernie__lora__lr0.0003__s2.auprc.json,True,1,NVIDIA GeForce RTX 3080 Ti,False,0.0006519090450520237
+bprna,rnaernie__lora__lr0.001__s0,True,fleet/worker_c/results/pilot/auprc/rnaernie__lora__lr0.001__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rnaernie__lp_ft__lr0.0001__s0,True,fleet/worker_c/results/from_worker_a/worker_b/pilot/auprc/rnaernie__lp_ft__lr0.0001__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0003056021099268058
+bprna,rnaernie__lp_ft__lr0.0001__s1,True,fleet/worker_c/results/pilot/auprc/rnaernie__lp_ft__lr0.0001__s1.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rnaernie__lp_ft__lr0.0001__s2,True,fleet/worker_c/results/pilot/auprc/rnaernie__lp_ft__lr0.0001__s2.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rnaernie__lp_ft__lr1e-05__s0,True,fleet/worker_d/results/from_worker_e/pilot/auprc/rnaernie__lp_ft__lr1e-05__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0005053432314571227
+bprna,rnaernie__lp_ft__lr3e-05__s0,True,fleet/worker_c/results/from_worker_a/pilot/auprc/rnaernie__lp_ft__lr3e-05__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0005222352493824411
+bprna,rnafm__full__lr0.0001__s0,True,fleet/worker_c/results/pilot/auprc/rnafm__full__lr0.0001__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rnafm__full__lr0.0001__s1,True,fleet/worker_d/results/from_worker_a/pilot/auprc/rnafm__full__lr0.0001__s1.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00044361651228147503
+bprna,rnafm__full__lr0.0001__s2,True,fleet/worker_d/results/from_worker_a/pilot/auprc/rnafm__full__lr0.0001__s2.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0005264054820894315
+bprna,rnafm__full__lr1e-05__s0,True,fleet/worker_c/results/from_worker_e/pilot/auprc/rnafm__full__lr1e-05__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00018568807962088263
+bprna,rnafm__full__lr3e-05__s0,True,fleet/worker_e/results/from_worker_a/pilot/auprc/rnafm__full__lr3e-05__s0.auprc.json,True,1,NVIDIA GeForce RTX 3080 Ti,False,0.00016316334237787
+bprna,rnafm__lora__lr0.0001__s0,True,fleet/worker_d/results/from_worker_e/pilot/auprc/rnafm__lora__lr0.0001__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0006452401011626252
+bprna,rnafm__lora__lr0.0003__s0,True,fleet/worker_d/results/pilot/auprc/rnafm__lora__lr0.0003__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rnafm__lora__lr0.001__s0,True,fleet/worker_d/results/from_worker_a/pilot/auprc/rnafm__lora__lr0.001__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,1.6453201328148204e-05
+bprna,rnafm__lora__lr0.001__s1,True,fleet/worker_e/results/from_worker_a/pilot/auprc/rnafm__lora__lr0.001__s1.auprc.json,True,1,NVIDIA GeForce RTX 3080 Ti,False,0.00020464328805880339
+bprna,rnafm__lora__lr0.001__s2,True,fleet/worker_d/results/from_worker_a/pilot/auprc/rnafm__lora__lr0.001__s2.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00038795383326295507
+bprna,rnafm__lp_ft__lr0.0001__s0,True,fleet/worker_c/results/from_worker_a/pilot/auprc/rnafm__lp_ft__lr0.0001__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00026041243138408277
+bprna,rnafm__lp_ft__lr0.0001__s1,True,fleet/worker_d/results/from_worker_a/pilot/auprc/rnafm__lp_ft__lr0.0001__s1.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0003996494615003954
+bprna,rnafm__lp_ft__lr0.0001__s2,True,fleet/worker_e/results/from_worker_a/pilot/auprc/rnafm__lp_ft__lr0.0001__s2.auprc.json,True,1,NVIDIA GeForce RTX 3080 Ti,False,0.00030919842403853703
+bprna,rnafm__lp_ft__lr1e-05__s0,True,fleet/worker_c/results/pilot/auprc/rnafm__lp_ft__lr1e-05__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,rnafm__lp_ft__lr3e-05__s0,True,fleet/worker_d/results/pilot/auprc/rnafm__lp_ft__lr3e-05__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,structrfm__full__lr0.0001__s0,True,fleet/worker_c/results/pilot/auprc/structrfm__full__lr0.0001__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,structrfm__full__lr0.0001__s1,True,fleet/worker_c/results/pilot/auprc/structrfm__full__lr0.0001__s1.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,structrfm__full__lr0.0001__s2,True,fleet/worker_c/results/pilot/auprc/structrfm__full__lr0.0001__s2.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,structrfm__full__lr1e-05__s0,True,fleet/worker_c/results/from_worker_a/pilot/auprc/structrfm__full__lr1e-05__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,4.9481023049802175e-05
+bprna,structrfm__full__lr3e-05__s0,True,fleet/worker_c/results/from_worker_a/pilot/auprc/structrfm__full__lr3e-05__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0003794360744544534
+bprna,structrfm__lora__lr0.0001__s0,True,fleet/worker_c/results/pilot/auprc/structrfm__lora__lr0.0001__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,structrfm__lora__lr0.0003__s0,True,fleet/worker_c/results/from_worker_a/pilot/auprc/structrfm__lora__lr0.0003__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,8.6309130025497e-05
+bprna,structrfm__lora__lr0.0003__s1,True,fleet/worker_c/results/pilot/auprc/structrfm__lora__lr0.0003__s1.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,structrfm__lora__lr0.0003__s2,True,fleet/worker_c/results/pilot/auprc/structrfm__lora__lr0.0003__s2.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,structrfm__lora__lr0.001__s0,True,fleet/worker_d/results/pilot/auprc/structrfm__lora__lr0.001__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,structrfm__lp_ft__lr0.0001__s0,True,fleet/worker_d/results/pilot/auprc/structrfm__lp_ft__lr0.0001__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,structrfm__lp_ft__lr0.0001__s1,True,fleet/worker_c/results/pilot/auprc/structrfm__lp_ft__lr0.0001__s1.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,structrfm__lp_ft__lr0.0001__s2,True,fleet/worker_c/results/pilot/auprc/structrfm__lp_ft__lr0.0001__s2.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+bprna,structrfm__lp_ft__lr1e-05__s0,True,fleet/worker_c/results/from_worker_e/pilot/auprc/structrfm__lp_ft__lr1e-05__s0.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00011100538896768875
+bprna,structrfm__lp_ft__lr3e-05__s0,True,fleet/worker_c/results/pilot/auprc/structrfm__lp_ft__lr3e-05__s0.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,ernierna__frozen_last__lr0.001__s0__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/ernierna__frozen_last__lr0.001__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00020234170397345763
+chanrg,ernierna__frozen_last__lr0.001__s1__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/ernierna__frozen_last__lr0.001__s1__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0001433857177149389
+chanrg,ernierna__frozen_last__lr0.001__s2__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/ernierna__frozen_last__lr0.001__s2__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0001726329196555243
+chanrg,ernierna__frozen_mix__lr0.003__s0__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/ernierna__frozen_mix__lr0.003__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00011877698246831603
+chanrg,ernierna__frozen_mix__lr0.003__s1__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/ernierna__frozen_mix__lr0.003__s1__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00026186704665931426
+chanrg,ernierna__frozen_mix__lr0.003__s2__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/ernierna__frozen_mix__lr0.003__s2__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00031339064379598547
+chanrg,ernierna__full__lr0.0001__s0__tr30000,True,fleet/worker_d/results/chanrg/auprc/ernierna__full__lr0.0001__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,ernierna__full__lr0.0001__s1__tr30000,True,fleet/worker_d/results/chanrg/auprc/ernierna__full__lr0.0001__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,ernierna__full__lr0.0001__s2__tr30000,True,fleet/worker_d/results/chanrg/auprc/ernierna__full__lr0.0001__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,ernierna__full__lr1e-05__s0__tr30000,True,fleet/worker_d/results/chanrg/auprc/ernierna__full__lr1e-05__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,ernierna__full__lr3e-05__s0__tr30000,True,fleet/worker_d/results/chanrg/auprc/ernierna__full__lr3e-05__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,ernierna__lora__lr0.0003__s0__tr30000,True,fleet/worker_c/results/chanrg/auprc/ernierna__lora__lr0.0003__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,ernierna__lora__lr0.0003__s1__tr30000,True,fleet/worker_c/results/chanrg/auprc/ernierna__lora__lr0.0003__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,ernierna__lora__lr0.0003__s2__tr30000,True,fleet/worker_c/results/chanrg/auprc/ernierna__lora__lr0.0003__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,ernierna__lp_ft__lr0.0001__s0__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/ernierna__lp_ft__lr0.0001__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00020075468320990275
+chanrg,ernierna__lp_ft__lr0.0001__s1__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/ernierna__lp_ft__lr0.0001__s1__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00038099058321139356
+chanrg,ernierna__lp_ft__lr0.0001__s2__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/ernierna__lp_ft__lr0.0001__s2__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00016899083549581917
+chanrg,ernierna__lp_ft__lr1e-05__s0__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/ernierna__lp_ft__lr1e-05__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0002062747920099639
+chanrg,ernierna__lp_ft__lr3e-05__s0__tr30000,True,fleet/worker_d/results/from_worker_e/chanrg/auprc/ernierna__lp_ft__lr3e-05__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00020370020364907093
+chanrg,ernierna__random_init__lr3e-05__s0__tr30000,True,fleet/worker_d/results/chanrg/auprc/ernierna__random_init__lr3e-05__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,ernierna__random_init__lr3e-05__s1__tr30000,True,fleet/worker_d/results/chanrg/auprc/ernierna__random_init__lr3e-05__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,ernierna__random_init__lr3e-05__s2__tr30000,True,fleet/worker_d/results/chanrg/auprc/ernierna__random_init__lr3e-05__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,none__onehot__lr0.003__s0__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/none__onehot__lr0.003__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,none__onehot__lr0.003__s1__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/none__onehot__lr0.003__s1__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,none__onehot__lr0.003__s2__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/none__onehot__lr0.003__s2__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rinalmo-mega__frozen_last__lr0.001__s0__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/rinalmo-mega__frozen_last__lr0.001__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00037571488621016
+chanrg,rinalmo-mega__frozen_last__lr0.001__s1__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/rinalmo-mega__frozen_last__lr0.001__s1__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,8.296203529656321e-05
+chanrg,rinalmo-mega__frozen_last__lr0.001__s2__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/rinalmo-mega__frozen_last__lr0.001__s2__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0002688424410844936
+chanrg,rinalmo-mega__frozen_mix__lr0.003__s0__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/rinalmo-mega__frozen_mix__lr0.003__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00013866138390383753
+chanrg,rinalmo-mega__frozen_mix__lr0.003__s1__tr30000,True,fleet/worker_d/results/from_worker_e/chanrg/auprc/rinalmo-mega__frozen_mix__lr0.003__s1__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00019043429373918896
+chanrg,rinalmo-mega__frozen_mix__lr0.003__s2__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/rinalmo-mega__frozen_mix__lr0.003__s2__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00010593711127604433
+chanrg,rinalmo-mega__full__lr0.0001__s0__tr30000,True,fleet/worker_d/results/chanrg/auprc/rinalmo-mega__full__lr0.0001__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rinalmo-mega__full__lr1e-05__s0__tr30000,True,fleet/worker_d/results/chanrg/auprc/rinalmo-mega__full__lr1e-05__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rinalmo-mega__full__lr3e-05__s0__tr30000,True,fleet/worker_d/results/chanrg/auprc/rinalmo-mega__full__lr3e-05__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rinalmo-mega__full__lr3e-05__s1__tr30000,True,fleet/worker_d/results/chanrg/auprc/rinalmo-mega__full__lr3e-05__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rinalmo-mega__full__lr3e-05__s2__tr30000,True,fleet/worker_d/results/chanrg/auprc/rinalmo-mega__full__lr3e-05__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rinalmo-mega__lora__lr0.0003__s0__tr30000,True,fleet/worker_d/results/chanrg/auprc/rinalmo-mega__lora__lr0.0003__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rinalmo-mega__lora__lr0.0003__s1__tr30000,True,fleet/worker_d/results/chanrg/auprc/rinalmo-mega__lora__lr0.0003__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rinalmo-mega__lora__lr0.0003__s2__tr30000,True,fleet/worker_d/results/chanrg/auprc/rinalmo-mega__lora__lr0.0003__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rinalmo-mega__lp_ft__lr0.0001__s0__tr30000,True,fleet/worker_c/results/chanrg/auprc/rinalmo-mega__lp_ft__lr0.0001__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rinalmo-mega__lp_ft__lr1e-05__s0__tr30000,True,fleet/worker_c/results/chanrg/auprc/rinalmo-mega__lp_ft__lr1e-05__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rinalmo-mega__lp_ft__lr3e-05__s0__tr30000,True,fleet/worker_c/results/chanrg/auprc/rinalmo-mega__lp_ft__lr3e-05__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rinalmo-mega__lp_ft__lr3e-05__s1__tr30000,True,fleet/worker_c/results/chanrg/auprc/rinalmo-mega__lp_ft__lr3e-05__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rinalmo-mega__lp_ft__lr3e-05__s2__tr30000,True,fleet/worker_c/results/chanrg/auprc/rinalmo-mega__lp_ft__lr3e-05__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rinalmo-mega__random_init__lr3e-05__s0__tr30000,True,fleet/worker_c/results/chanrg/auprc/rinalmo-mega__random_init__lr3e-05__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rinalmo-mega__random_init__lr3e-05__s1__tr30000,True,fleet/worker_c/results/chanrg/auprc/rinalmo-mega__random_init__lr3e-05__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rinalmo-mega__random_init__lr3e-05__s2__tr30000,True,fleet/worker_c/results/chanrg/auprc/rinalmo-mega__random_init__lr3e-05__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rinalmo-micro__frozen_last__lr0.003__s0__tr30000,True,fleet/worker_a/results/chanrg/auprc/rinalmo-micro__frozen_last__lr0.003__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rinalmo-micro__frozen_last__lr0.003__s1__tr30000,True,fleet/worker_a/results/chanrg/auprc/rinalmo-micro__frozen_last__lr0.003__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rinalmo-micro__frozen_last__lr0.003__s2__tr30000,True,fleet/worker_a/results/chanrg/auprc/rinalmo-micro__frozen_last__lr0.003__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rinalmo-micro__frozen_mix__lr0.003__s0__tr30000,True,fleet/worker_a/results/chanrg/auprc/rinalmo-micro__frozen_mix__lr0.003__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,False,0.0003067933131659928
+chanrg,rinalmo-micro__frozen_mix__lr0.003__s1__tr30000,True,fleet/worker_a/results/chanrg/auprc/rinalmo-micro__frozen_mix__lr0.003__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,False,8.363833528254871e-05
+chanrg,rinalmo-micro__frozen_mix__lr0.003__s2__tr30000,True,fleet/worker_a/results/chanrg/auprc/rinalmo-micro__frozen_mix__lr0.003__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,False,0.00018084932848339008
+chanrg,rinalmo-micro__full__lr0.0001__s0__tr30000,True,fleet/worker_a/results/chanrg/auprc/rinalmo-micro__full__lr0.0001__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,False,6.637616658622392e-05
+chanrg,rinalmo-micro__full__lr0.0001__s1__tr30000,True,fleet/worker_a/results/chanrg/auprc/rinalmo-micro__full__lr0.0001__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,False,0.00021372768225519367
+chanrg,rinalmo-micro__full__lr0.0001__s2__tr30000,True,fleet/worker_a/results/chanrg/auprc/rinalmo-micro__full__lr0.0001__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,False,0.0001862558042267093
+chanrg,rinalmo-micro__full__lr1e-05__s0__tr30000,True,fleet/worker_d/results/from_worker_a/chanrg/auprc/rinalmo-micro__full__lr1e-05__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,9.500561004016639e-05
+chanrg,rinalmo-micro__full__lr3e-05__s0__tr30000,True,fleet/worker_e/results/from_worker_a/chanrg/auprc/rinalmo-micro__full__lr3e-05__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 3080 Ti,False,0.000258222629398841
+chanrg,rinalmo-micro__lora__lr0.0003__s0__tr30000,True,fleet/worker_a/results/chanrg/auprc/rinalmo-micro__lora__lr0.0003__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,False,0.0005647640772049045
+chanrg,rinalmo-micro__lora__lr0.0003__s1__tr30000,True,fleet/worker_a/results/chanrg/auprc/rinalmo-micro__lora__lr0.0003__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,False,8.013054712849299e-05
+chanrg,rinalmo-micro__lora__lr0.0003__s2__tr30000,True,fleet/worker_a/results/chanrg/auprc/rinalmo-micro__lora__lr0.0003__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,False,0.00017972957304496218
+chanrg,rinalmo-micro__lp_ft__lr0.0001__s0__tr30000,True,fleet/worker_a/results/chanrg/auprc/rinalmo-micro__lp_ft__lr0.0001__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rinalmo-micro__lp_ft__lr0.0001__s1__tr30000,True,fleet/worker_a/results/chanrg/auprc/rinalmo-micro__lp_ft__lr0.0001__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rinalmo-micro__lp_ft__lr0.0001__s2__tr30000,True,fleet/worker_a/results/chanrg/auprc/rinalmo-micro__lp_ft__lr0.0001__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rinalmo-micro__lp_ft__lr1e-05__s0__tr30000,True,fleet/worker_c/results/from_worker_a/chanrg/auprc/rinalmo-micro__lp_ft__lr1e-05__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00024100749459637916
+chanrg,rinalmo-micro__lp_ft__lr3e-05__s0__tr30000,True,fleet/worker_d/results/from_worker_a/chanrg/auprc/rinalmo-micro__lp_ft__lr3e-05__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00013467930207744505
+chanrg,rinalmo-micro__random_init__lr0.0001__s0__tr30000,True,fleet/worker_a/results/chanrg/auprc/rinalmo-micro__random_init__lr0.0001__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rinalmo-micro__random_init__lr0.0001__s1__tr30000,True,fleet/worker_a/results/chanrg/auprc/rinalmo-micro__random_init__lr0.0001__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rinalmo-micro__random_init__lr0.0001__s2__tr30000,True,fleet/worker_a/results/chanrg/auprc/rinalmo-micro__random_init__lr0.0001__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rnaernie__frozen_last__lr0.001__s0__tr30000,True,fleet/worker_d/results/from_worker_e/chanrg/auprc/rnaernie__frozen_last__lr0.001__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0004694017460395994
+chanrg,rnaernie__frozen_last__lr0.001__s1__tr30000,True,fleet/worker_c/results/chanrg/auprc/rnaernie__frozen_last__lr0.001__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnaernie__frozen_last__lr0.001__s2__tr30000,True,fleet/worker_d/results/chanrg/auprc/rnaernie__frozen_last__lr0.001__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnaernie__frozen_mix__lr0.003__s0__tr30000,True,fleet/worker_c/results/chanrg/auprc/rnaernie__frozen_mix__lr0.003__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnaernie__frozen_mix__lr0.003__s1__tr30000,True,fleet/worker_b/results/chanrg/auprc/rnaernie__frozen_mix__lr0.003__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rnaernie__frozen_mix__lr0.003__s2__tr30000,True,fleet/worker_d/results/chanrg/auprc/rnaernie__frozen_mix__lr0.003__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnaernie__full__lr0.0001__s0__tr30000,True,fleet/worker_a/results/chanrg/auprc/rnaernie__full__lr0.0001__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rnaernie__full__lr0.0001__s1__tr30000,True,fleet/worker_a/results/chanrg/auprc/rnaernie__full__lr0.0001__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rnaernie__full__lr0.0001__s2__tr30000,True,fleet/worker_d/results/chanrg/auprc/rnaernie__full__lr0.0001__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnaernie__full__lr1e-05__s0__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/rnaernie__full__lr1e-05__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.000346478169315656
+chanrg,rnaernie__full__lr3e-05__s0__tr30000,True,fleet/worker_d/results/from_worker_e/chanrg/auprc/rnaernie__full__lr3e-05__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00018609564880134322
+chanrg,rnaernie__lora__lr0.0003__s0__tr30000,True,fleet/worker_c/results/chanrg/auprc/rnaernie__lora__lr0.0003__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnaernie__lora__lr0.0003__s1__tr30000,True,fleet/worker_d/results/chanrg/auprc/rnaernie__lora__lr0.0003__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnaernie__lora__lr0.0003__s2__tr30000,True,fleet/worker_b/results/chanrg/auprc/rnaernie__lora__lr0.0003__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rnaernie__lp_ft__lr0.0001__s0__tr30000,True,fleet/worker_c/results/chanrg/auprc/rnaernie__lp_ft__lr0.0001__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnaernie__lp_ft__lr0.0001__s1__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/rnaernie__lp_ft__lr0.0001__s1__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0002577992836964027
+chanrg,rnaernie__lp_ft__lr0.0001__s2__tr30000,True,fleet/worker_b/results/chanrg/auprc/rnaernie__lp_ft__lr0.0001__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rnaernie__lp_ft__lr1e-05__s0__tr30000,True,fleet/worker_d/results/chanrg/auprc/rnaernie__lp_ft__lr1e-05__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnaernie__lp_ft__lr3e-05__s0__tr30000,True,fleet/worker_c/results/from_worker_a/chanrg/auprc/rnaernie__lp_ft__lr3e-05__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00012641281491998502
+chanrg,rnaernie__random_init__lr1e-05__s0__tr30000,True,fleet/worker_d/results/chanrg/auprc/rnaernie__random_init__lr1e-05__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnaernie__random_init__lr1e-05__s1__tr30000,True,fleet/worker_a/results/chanrg/auprc/rnaernie__random_init__lr1e-05__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rnaernie__random_init__lr1e-05__s2__tr30000,True,fleet/worker_c/results/chanrg/auprc/rnaernie__random_init__lr1e-05__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnafm__frozen_last__lr0.001__s0__tr30000,True,fleet/worker_d/results/from_worker_e/chanrg/auprc/rnafm__frozen_last__lr0.001__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0004081707253251743
+chanrg,rnafm__frozen_last__lr0.001__s1__tr30000,True,fleet/worker_a/results/chanrg/auprc/rnafm__frozen_last__lr0.001__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rnafm__frozen_last__lr0.001__s2__tr30000,True,fleet/worker_d/results/chanrg/auprc/rnafm__frozen_last__lr0.001__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnafm__frozen_mix__lr0.003__s0__tr30000,True,fleet/worker_d/results/chanrg/auprc/rnafm__frozen_mix__lr0.003__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnafm__frozen_mix__lr0.003__s1__tr30000,True,fleet/worker_a/results/chanrg/auprc/rnafm__frozen_mix__lr0.003__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rnafm__frozen_mix__lr0.003__s2__tr30000,True,fleet/worker_d/results/chanrg/auprc/rnafm__frozen_mix__lr0.003__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnafm__full__lr0.0001__s0__tr30000,True,fleet/worker_a/results/chanrg/auprc/rnafm__full__lr0.0001__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rnafm__full__lr0.0001__s1__tr30000,True,fleet/worker_d/results/chanrg/auprc/rnafm__full__lr0.0001__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnafm__full__lr0.0001__s2__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/rnafm__full__lr0.0001__s2__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0002040920684679426
+chanrg,rnafm__full__lr1e-05__s0__tr30000,True,fleet/worker_d/results/from_worker_a/chanrg/auprc/rnafm__full__lr1e-05__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00010033724646552056
+chanrg,rnafm__full__lr3e-05__s0__tr30000,True,fleet/worker_d/results/chanrg/auprc/rnafm__full__lr3e-05__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnafm__lora__lr0.001__s0__tr30000,True,fleet/worker_c/results/chanrg/auprc/rnafm__lora__lr0.001__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnafm__lora__lr0.001__s1__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/rnafm__lora__lr0.001__s1__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00015140237677785384
+chanrg,rnafm__lora__lr0.001__s2__tr30000,True,fleet/worker_a/results/chanrg/auprc/rnafm__lora__lr0.001__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rnafm__lp_ft__lr0.0001__s0__tr30000,True,fleet/worker_c/results/chanrg/auprc/rnafm__lp_ft__lr0.0001__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnafm__lp_ft__lr0.0001__s1__tr30000,True,fleet/worker_a/results/chanrg/auprc/rnafm__lp_ft__lr0.0001__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,rnafm__lp_ft__lr0.0001__s2__tr30000,True,fleet/worker_d/results/from_worker_e/chanrg/auprc/rnafm__lp_ft__lr0.0001__s2__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.000249208521514499
+chanrg,rnafm__lp_ft__lr1e-05__s0__tr30000,True,fleet/worker_e/results/from_worker_a/chanrg/auprc/rnafm__lp_ft__lr1e-05__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 3080 Ti,False,0.0003044177983535512
+chanrg,rnafm__lp_ft__lr3e-05__s0__tr30000,True,fleet/worker_c/results/from_worker_a/chanrg/auprc/rnafm__lp_ft__lr3e-05__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.000207579982489825
+chanrg,rnafm__random_init__lr3e-05__s0__tr30000,True,fleet/worker_c/results/chanrg/auprc/rnafm__random_init__lr3e-05__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnafm__random_init__lr3e-05__s1__tr30000,True,fleet/worker_c/results/chanrg/auprc/rnafm__random_init__lr3e-05__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,rnafm__random_init__lr3e-05__s2__tr30000,True,fleet/worker_d/results/chanrg/auprc/rnafm__random_init__lr3e-05__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,structrfm__frozen_last__lr0.001__s0__tr30000,True,fleet/worker_d/results/chanrg/auprc/structrfm__frozen_last__lr0.001__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,structrfm__frozen_last__lr0.001__s1__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/structrfm__frozen_last__lr0.001__s1__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0002675037000424152
+chanrg,structrfm__frozen_last__lr0.001__s2__tr30000,True,fleet/worker_a/results/chanrg/auprc/structrfm__frozen_last__lr0.001__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,structrfm__frozen_mix__lr0.003__s0__tr30000,True,fleet/worker_d/results/chanrg/auprc/structrfm__frozen_mix__lr0.003__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,structrfm__frozen_mix__lr0.003__s1__tr30000,True,fleet/worker_c/results/chanrg/auprc/structrfm__frozen_mix__lr0.003__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,structrfm__frozen_mix__lr0.003__s2__tr30000,True,fleet/worker_a/results/chanrg/auprc/structrfm__frozen_mix__lr0.003__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,structrfm__full__lr0.0001__s0__tr30000,True,fleet/worker_d/results/chanrg/auprc/structrfm__full__lr0.0001__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,structrfm__full__lr0.0001__s1__tr30000,True,fleet/worker_d/results/from_worker_e/chanrg/auprc/structrfm__full__lr0.0001__s1__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00034098984850255976
+chanrg,structrfm__full__lr0.0001__s2__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/structrfm__full__lr0.0001__s2__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00013976014985650487
+chanrg,structrfm__full__lr1e-05__s0__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/structrfm__full__lr1e-05__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00021101654292607352
+chanrg,structrfm__full__lr3e-05__s0__tr30000,True,fleet/worker_c/results/chanrg/auprc/structrfm__full__lr3e-05__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,structrfm__lora__lr0.0003__s0__tr30000,True,fleet/worker_a/results/chanrg/auprc/structrfm__lora__lr0.0003__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,structrfm__lora__lr0.0003__s1__tr30000,True,fleet/worker_d/results/from_worker_e/chanrg/auprc/structrfm__lora__lr0.0003__s1__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.0002504776303470513
+chanrg,structrfm__lora__lr0.0003__s2__tr30000,True,fleet/worker_a/results/chanrg/auprc/structrfm__lora__lr0.0003__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,structrfm__lp_ft__lr0.0001__s0__tr30000,True,fleet/worker_c/results/from_worker_e/chanrg/auprc/structrfm__lp_ft__lr0.0001__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00012973306511576688
+chanrg,structrfm__lp_ft__lr0.0001__s1__tr30000,True,fleet/worker_a/results/chanrg/auprc/structrfm__lp_ft__lr0.0001__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,structrfm__lp_ft__lr0.0001__s2__tr30000,True,fleet/worker_d/results/from_worker_e/chanrg/auprc/structrfm__lp_ft__lr0.0001__s2__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00024397650827839845
+chanrg,structrfm__lp_ft__lr1e-05__s0__tr30000,True,fleet/worker_d/results/from_worker_a/chanrg/auprc/structrfm__lp_ft__lr1e-05__s0__tr30000.auprc.json,True,1,NVIDIA GeForce RTX 4080 SUPER,False,0.00021856304092626733
+chanrg,structrfm__lp_ft__lr3e-05__s0__tr30000,True,fleet/worker_c/results/chanrg/auprc/structrfm__lp_ft__lr3e-05__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,structrfm__random_init__lr3e-05__s0__tr30000,True,fleet/worker_a/results/chanrg/auprc/structrfm__random_init__lr3e-05__s0__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4090,True,0.0
+chanrg,structrfm__random_init__lr3e-05__s1__tr30000,True,fleet/worker_d/results/chanrg/auprc/structrfm__random_init__lr3e-05__s1__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0
+chanrg,structrfm__random_init__lr3e-05__s2__tr30000,True,fleet/worker_c/results/chanrg/auprc/structrfm__random_init__lr3e-05__s2__tr30000.auprc.json,False,1,NVIDIA GeForce RTX 4080 SUPER,True,0.0

@@ -1,0 +1,206 @@
+{
+ "urs_counts": {
+  "21": 29757033,
+  "18": 26711206,
+  "17": 26129714,
+  "16": 30427614,
+  "17_or_18": 26711206,
+  "16_not_in_21": 6002623,
+  "17_not_in_21": 2,
+  "18_not_in_21": 2
+ },
+ "chunks": [
+  {
+   "chunk": 0,
+   "records": 2600000,
+   "residues": 2162809115,
+   "kinds": {
+    "rnacentral21": 2600000
+   },
+   "records_rnafm": 2334295,
+   "records_rnafm_r16": 2133995,
+   "records_rnafm_r17": 2283358,
+   "records_rnafm_r18": 2334295,
+   "records_rnafm_r21": 2600000
+  },
+  {
+   "chunk": 1,
+   "records": 2400000,
+   "residues": 2000933844,
+   "kinds": {
+    "rnacentral21": 2400000
+   },
+   "records_rnafm": 2154036,
+   "records_rnafm_r16": 1969352,
+   "records_rnafm_r17": 2106882,
+   "records_rnafm_r18": 2154036,
+   "records_rnafm_r21": 2400000
+  },
+  {
+   "chunk": 2,
+   "records": 2400000,
+   "residues": 2005500533,
+   "kinds": {
+    "rnacentral21": 2400000
+   },
+   "records_rnafm": 2154888,
+   "records_rnafm_r16": 1970787,
+   "records_rnafm_r17": 2108061,
+   "records_rnafm_r18": 2154888,
+   "records_rnafm_r21": 2400000
+  },
+  {
+   "chunk": 3,
+   "records": 2400000,
+   "residues": 2003621405,
+   "kinds": {
+    "rnacentral21": 2400000
+   },
+   "records_rnafm": 2154240,
+   "records_rnafm_r16": 1970699,
+   "records_rnafm_r17": 2107521,
+   "records_rnafm_r18": 2154240,
+   "records_rnafm_r21": 2400000
+  },
+  {
+   "chunk": 4,
+   "records": 2400000,
+   "residues": 2012681828,
+   "kinds": {
+    "rnacentral21": 2400000
+   },
+   "records_rnafm": 2153898,
+   "records_rnafm_r16": 1970393,
+   "records_rnafm_r17": 2107202,
+   "records_rnafm_r18": 2153898,
+   "records_rnafm_r21": 2400000
+  },
+  {
+   "chunk": 5,
+   "records": 2400000,
+   "residues": 2005179633,
+   "kinds": {
+    "rnacentral21": 2400000
+   },
+   "records_rnafm": 2153724,
+   "records_rnafm_r16": 1969292,
+   "records_rnafm_r17": 2106915,
+   "records_rnafm_r18": 2153724,
+   "records_rnafm_r21": 2400000
+  },
+  {
+   "chunk": 6,
+   "records": 2400000,
+   "residues": 2004524135,
+   "kinds": {
+    "rnacentral21": 2400000
+   },
+   "records_rnafm": 2154680,
+   "records_rnafm_r16": 1970061,
+   "records_rnafm_r17": 2107939,
+   "records_rnafm_r18": 2154680,
+   "records_rnafm_r21": 2400000
+  },
+  {
+   "chunk": 7,
+   "records": 2400000,
+   "residues": 2013068852,
+   "kinds": {
+    "rnacentral21": 2400000
+   },
+   "records_rnafm": 2154990,
+   "records_rnafm_r16": 1971027,
+   "records_rnafm_r17": 2107948,
+   "records_rnafm_r18": 2154990,
+   "records_rnafm_r21": 2400000
+  },
+  {
+   "chunk": 8,
+   "records": 2400000,
+   "residues": 2004545148,
+   "kinds": {
+    "rnacentral21": 2400000
+   },
+   "records_rnafm": 2153861,
+   "records_rnafm_r16": 1969084,
+   "records_rnafm_r17": 2106990,
+   "records_rnafm_r18": 2153861,
+   "records_rnafm_r21": 2400000
+  },
+  {
+   "chunk": 9,
+   "records": 2400000,
+   "residues": 2004033450,
+   "kinds": {
+    "rnacentral21": 2400000
+   },
+   "records_rnafm": 2154887,
+   "records_rnafm_r16": 1970358,
+   "records_rnafm_r17": 2107921,
+   "records_rnafm_r18": 2154887,
+   "records_rnafm_r21": 2400000
+  },
+  {
+   "chunk": 10,
+   "records": 2400000,
+   "residues": 2015131823,
+   "kinds": {
+    "rnacentral21": 2400000
+   },
+   "records_rnafm": 2153457,
+   "records_rnafm_r16": 1969040,
+   "records_rnafm_r17": 2106438,
+   "records_rnafm_r18": 2153457,
+   "records_rnafm_r21": 2400000
+  },
+  {
+   "chunk": 11,
+   "records": 2400000,
+   "residues": 2001310298,
+   "kinds": {
+    "rnacentral21": 2400000
+   },
+   "records_rnafm": 2154712,
+   "records_rnafm_r16": 1969546,
+   "records_rnafm_r17": 2107625,
+   "records_rnafm_r18": 2154712,
+   "records_rnafm_r21": 2400000
+  },
+  {
+   "chunk": 12,
+   "records": 3776366,
+   "residues": 2026030896,
+   "kinds": {
+    "rnacentral21": 757033,
+    "rnacentral18_only": 2,
+    "rnacentral17_only": 0,
+    "rnacentral16_only": 3019331
+   },
+   "records_rnafm": 679538,
+   "records_rnafm_r16": 3640690,
+   "records_rnafm_r17": 664914,
+   "records_rnafm_r18": 679538,
+   "records_rnafm_r21": 757033
+  },
+  {
+   "chunk": 13,
+   "records": 2983290,
+   "residues": 1143230126,
+   "kinds": {
+    "rnacentral16_only": 2983290
+   },
+   "records_rnafm": 0,
+   "records_rnafm_r16": 2983290,
+   "records_rnafm_r17": 0,
+   "records_rnafm_r18": 0,
+   "records_rnafm_r21": 0
+  }
+ ],
+ "records": {
+  "rnacentral21": 29757033,
+  "rnacentral18_only": 2,
+  "rnacentral17_only": 0,
+  "rnacentral16_only": 6002621
+ },
+ "residues": 27402601086
+}

@@ -1,0 +1,235 @@
+{
+ "manifest": "newsets/manifest.csv",
+ "manifest_sha256": "94ff6651fc3c6449ccb0092a7539af9dd2ca5c5df91196e796d48ae6805a8306",
+ "inputs_sha256": {
+  "rna/results/fleet/worker_a/rna-unexposed/pdb/meta.csv": "75faf68d58f1ef4b533f3d7d96ca52c892ada6e33e8697fa1186347fb468fa66",
+  "rna/results/fleet/worker_a/rna-unexposed/pdb/test.jsonl": "7a626b802954d8a66a5811a0994baf03178e499b9a1a66425bd0df80fee37344",
+  "rna/results/fleet/worker_a/rna-unexposed/designed/meta.csv": "b7a02af630ba3e4c65d72ba559fe4f123717a2fdf67b6d89101472db92edebb9",
+  "rna/results/fleet/worker_a/rna-unexposed/designed/strong.jsonl": "5a9686421a11095ca381223a7bd498ad42513d6024981ecd5f89d6cdf8ae1e6a",
+  "rna/results/fleet/worker_a/rna-unexposed/designed/secondary.jsonl": "cff3e8779048158e04514617941f63b71200d6ffe643fafce0c04c2a9203881e",
+  "rna/results/fleet/worker_a/rna-unexposed/designed/strong_construct.jsonl": "245c63d270c213fa502274f8d7bde7a46e1cddc82c73b1e9782cfac03de7a964",
+  "rna/results/fleet/worker_a/rna-unexposed/designed/secondary_construct.jsonl": "546d2980f2f2c467195c8fb845c339000082d9f284dcbcca5b3a9a6461b4d21f",
+  "rna/results/fleet/worker_a/rna-unexposed/screen/newsets_exposure/exposure_sequences.csv": "9aa28852ac3dea5b1b60c36ebcac5d8fbeeb38e00b9dc9dc172e9185734e4e76",
+  "rna/results/fleet/worker_c/e5_rnafm/exposure_sequences.csv": "c69e894046f0bca61c93bdc882b469c2206359cbae2b1b62fcb419e0c2daa1e2",
+  "rna/results/fleet/worker_c/e5_structrfm/exposure_sequences.csv": "897abf887901890c3fdb3f65204629befda9179121f74e3b102abefdb96d4e19",
+  "rna/results/fleet/worker_c/e5_rnaernie/exposure_sequences.csv": "75e0f8b7ce0985bc61a3b03e1ac085b8727b6b49ef401faa88977afe27cdd88e",
+  "rna/results/fleet/worker_a/rna-unexposed/screen/newsets_exposure/train_overlap/train_overlap.csv": "5454d031885d681e9685737fba84959316771527181e4cae9dd22804e5e950ae"
+ },
+ "counts": [
+  {
+   "set": "designed_secondary",
+   "corpus": "ernierna",
+   "subset": "all",
+   "n": 7448,
+   "clusters": 1229,
+   "role": "descriptive"
+  },
+  {
+   "set": "designed_secondary",
+   "corpus": "rinalmo",
+   "subset": "all",
+   "n": 7444,
+   "clusters": 1225,
+   "role": "descriptive"
+  },
+  {
+   "set": "designed_secondary",
+   "corpus": "rnaernie",
+   "subset": "all",
+   "n": 7448,
+   "clusters": 1229,
+   "role": "descriptive"
+  },
+  {
+   "set": "designed_secondary",
+   "corpus": "rnafm",
+   "subset": "all",
+   "n": 7448,
+   "clusters": 1229,
+   "role": "descriptive"
+  },
+  {
+   "set": "designed_secondary",
+   "corpus": "structrfm",
+   "subset": "all",
+   "n": 7447,
+   "clusters": 1228,
+   "role": "descriptive"
+  },
+  {
+   "set": "designed_strong",
+   "corpus": "ernierna",
+   "subset": "all",
+   "n": 6528,
+   "clusters": 60,
+   "role": "intervals"
+  },
+  {
+   "set": "designed_strong",
+   "corpus": "ernierna",
+   "subset": "synthetic",
+   "n": 2356,
+   "clusters": 25,
+   "role": "intervals"
+  },
+  {
+   "set": "designed_strong",
+   "corpus": "rinalmo",
+   "subset": "all",
+   "n": 6527,
+   "clusters": 60,
+   "role": "intervals"
+  },
+  {
+   "set": "designed_strong",
+   "corpus": "rinalmo",
+   "subset": "synthetic",
+   "n": 2356,
+   "clusters": 25,
+   "role": "intervals"
+  },
+  {
+   "set": "designed_strong",
+   "corpus": "rnaernie",
+   "subset": "all",
+   "n": 6528,
+   "clusters": 60,
+   "role": "intervals"
+  },
+  {
+   "set": "designed_strong",
+   "corpus": "rnaernie",
+   "subset": "synthetic",
+   "n": 2356,
+   "clusters": 25,
+   "role": "intervals"
+  },
+  {
+   "set": "designed_strong",
+   "corpus": "rnafm",
+   "subset": "all",
+   "n": 6528,
+   "clusters": 60,
+   "role": "intervals"
+  },
+  {
+   "set": "designed_strong",
+   "corpus": "rnafm",
+   "subset": "synthetic",
+   "n": 2356,
+   "clusters": 25,
+   "role": "intervals"
+  },
+  {
+   "set": "designed_strong",
+   "corpus": "structrfm",
+   "subset": "all",
+   "n": 6527,
+   "clusters": 60,
+   "role": "intervals"
+  },
+  {
+   "set": "designed_strong",
+   "corpus": "structrfm",
+   "subset": "synthetic",
+   "n": 2356,
+   "clusters": 25,
+   "role": "intervals"
+  },
+  {
+   "set": "pdb",
+   "corpus": "ernierna",
+   "subset": "all",
+   "n": 366,
+   "clusters": 275,
+   "role": "intervals"
+  },
+  {
+   "set": "pdb",
+   "corpus": "rinalmo",
+   "subset": "all",
+   "n": 309,
+   "clusters": 234,
+   "role": "intervals"
+  },
+  {
+   "set": "pdb",
+   "corpus": "rnaernie",
+   "subset": "all",
+   "n": 376,
+   "clusters": 279,
+   "role": "intervals"
+  },
+  {
+   "set": "pdb",
+   "corpus": "rnafm",
+   "subset": "all",
+   "n": 380,
+   "clusters": 280,
+   "role": "intervals"
+  },
+  {
+   "set": "pdb",
+   "corpus": "structrfm",
+   "subset": "all",
+   "n": 282,
+   "clusters": 214,
+   "role": "intervals"
+  },
+  {
+   "set": "pdb_long",
+   "corpus": "ernierna",
+   "subset": "all",
+   "n": 20,
+   "clusters": 10,
+   "role": "descriptive"
+  },
+  {
+   "set": "pdb_long",
+   "corpus": "rinalmo",
+   "subset": "all",
+   "n": 14,
+   "clusters": 7,
+   "role": "descriptive"
+  },
+  {
+   "set": "pdb_long",
+   "corpus": "rnaernie",
+   "subset": "all",
+   "n": 39,
+   "clusters": 23,
+   "role": "descriptive"
+  },
+  {
+   "set": "pdb_long",
+   "corpus": "rnafm",
+   "subset": "all",
+   "n": 20,
+   "clusters": 10,
+   "role": "descriptive"
+  },
+  {
+   "set": "pdb_long",
+   "corpus": "structrfm",
+   "subset": "all",
+   "n": 39,
+   "clusters": 23,
+   "role": "descriptive"
+  }
+ ],
+ "rules": {
+  "train_cap": 512,
+  "long_cap": 1022,
+  "cutoff_flag": {
+   "ernierna": "post_ernie",
+   "rinalmo": "post_rinalmo",
+   "rnafm": "post_ernie"
+  },
+  "exposure_only_corpora": [
+   "structrfm",
+   "rnaernie"
+  ],
+  "rnaernie_column": "rnaernie_authors_file",
+  "min_clusters": 20
+ }
+}

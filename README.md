@@ -4,7 +4,9 @@ Code for a study of how adaptation methods for RNA foundation models (frozen pro
 LoRA, full fine-tuning, random initialisation) affect RNA secondary-structure prediction on new RNA families
 (out-of-distribution test sets), on bpRNA and CHANRG, for six pretrained encoders.
 
-This repository holds the code only. Datasets, model weights, results and documents are not included.
+This repository holds the code, the split manifests and the results of the study: the result file of every run,
+the analysis outputs and the pretraining-exposure audit. Datasets, model weights and documents are not included.
+The split manifests and the exposure tables list sequence identifiers only, without sequences or structures.
 
 ## Layout
 
@@ -15,6 +17,9 @@ This repository holds the code only. Datasets, model weights, results and docume
 | `rna/requirements.lock.txt` | pinned environment |
 | `rna/env_worker.sh` | builds that environment with `uv` and checks it |
 | `rna/launch_pilot.sh`, `rna/launch_chanrg.sh` | the launchers that ran the grid on several GPU machines over ssh (kept for the record; machine names are placeholders `worker_a` to `worker_g`) |
+| `rna/splits/` | split manifests: the identifiers of every split of bpRNA and CHANRG and of the 30,000-sequence CHANRG training subsample (`rna/splits/README.md`) |
+| `rna/results/fleet/` | the result JSON of every training run, per GPU machine (`worker_a` to `worker_g`), and the exposure audit tables |
+| `rna/results/analysis_2026-11-28/` | analysis outputs behind the tables and figures: contrasts, diagnostics, exposure strata, unexposed test sets, drift, near-tie check |
 
 | module | role |
 |---|---|
@@ -58,3 +63,8 @@ two tests that start CUDA child processes (`test_real_child_processes`, `test_re
 | pretraining corpora for the exposure audit | RNAcentral and Rfam releases | `rnaft.exposure*` |
 
 Prepared files go to `rna/data/`; runs write to `rna/results/`.
+
+## License
+
+The code is released under the MIT License (`LICENSE`). It depends on MultiMolecule, which is AGPL-3.0, and the
+datasets and pretrained encoders keep the licenses of their sources.

@@ -1,0 +1,124 @@
+{
+ "max_len_exclusive": 512,
+ "releases": {
+  "16": {
+   "active": 30427614,
+   "active_lt_max_len": 20489003
+  },
+  "17": {
+   "active": 26129714,
+   "active_lt_max_len": 17233007
+  },
+  "18": {
+   "active": 26711206,
+   "active_lt_max_len": 17645949
+  },
+  "21": {
+   "active": 29757033,
+   "active_lt_max_len": 19410244
+  }
+ },
+ "closest_to_23M": "16",
+ "bracket_chunks": [
+  {
+   "chunk": 0,
+   "records": 7043981,
+   "residues": 2029965552,
+   "kinds": {
+    "rnacentral21": 7043981
+   },
+   "records_per_column": [
+    5889746,
+    6254007,
+    6403777,
+    7043981
+   ]
+  },
+  {
+   "chunk": 1,
+   "records": 7045198,
+   "residues": 2030556150,
+   "kinds": {
+    "rnacentral21": 7045198
+   },
+   "records_per_column": [
+    5889796,
+    6255257,
+    6404910,
+    7045198
+   ]
+  },
+  {
+   "chunk": 2,
+   "records": 6612177,
+   "residues": 2013844492,
+   "kinds": {
+    "rnacentral21": 5321065,
+    "rnacentral18_only": 0,
+    "rnacentral17_only": 0,
+    "rnacentral16_only": 1291112
+   },
+   "records_per_column": [
+    5738315,
+    4723743,
+    4837262,
+    5321065
+   ]
+  },
+  {
+   "chunk": 3,
+   "records": 2971146,
+   "residues": 1045710143,
+   "kinds": {
+    "rnacentral16_only": 2971146
+   },
+   "records_per_column": [
+    2971146,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "authors_file": {
+  "path": "/workers/worker_c/e5_rnaernie/authors/pre_random_all.fasta",
+  "records": 25904123,
+  "records_lt_max_len": 17992815,
+  "records_empty": 0,
+  "chunks": [
+   {
+    "chunk": 0,
+    "records": 7000000,
+    "residues": 2015252499,
+    "kinds": {
+     "authors_file": 7000000
+    },
+    "records_per_column": [
+     7000000
+    ]
+   },
+   {
+    "chunk": 1,
+    "records": 7000000,
+    "residues": 2015558902,
+    "kinds": {
+     "authors_file": 7000000
+    },
+    "records_per_column": [
+     7000000
+    ]
+   },
+   {
+    "chunk": 2,
+    "records": 3992815,
+    "residues": 1150396600,
+    "kinds": {
+     "authors_file": 3992815
+    },
+    "records_per_column": [
+     3992815
+    ]
+   }
+  ]
+ }
+}

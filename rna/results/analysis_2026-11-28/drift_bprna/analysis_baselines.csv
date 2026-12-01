@@ -1,0 +1,13 @@
+model,baseline,name,run,seed,train_subsample,probe,drift_mean,drift_last_quarter,knn_drift_mean,knn_drift_last_quarter
+ernierna,random_untrained,ernierna__random_untrained__seed0__n500.baseline,,0,,val,0.7907378042516116,0.9314285777340814,0.8217142740885417,0.9766357421875
+ernierna,random_untrained,ernierna__random_untrained__seed0__n500.baseline,,0,,test_ood,0.7329563730523232,0.8733401646871634,0.8206136067708334,0.9722005208333333
+rinalmo-mega,random_untrained,rinalmo-mega__random_untrained__seed0__n500.baseline,,0,,val,0.2878382680810071,0.5163267900874822,0.9384464518229166,0.933428955078125
+rinalmo-mega,random_untrained,rinalmo-mega__random_untrained__seed0__n500.baseline,,0,,test_ood,0.24005538423583972,0.4248298254152735,0.9460685221354167,0.94429931640625
+rinalmo-micro,random_untrained,rinalmo-micro__random_untrained__seed0__n500.baseline,,0,,val,0.2695823440573206,0.43840501675130994,0.94029541015625,0.9350016276041666
+rinalmo-micro,random_untrained,rinalmo-micro__random_untrained__seed0__n500.baseline,,0,,test_ood,0.21675845998726195,0.3474609836523058,0.9505655924479167,0.9521240234375
+rnaernie,random_untrained,rnaernie__random_untrained__seed0__n500.baseline,,0,,val,0.2360659781510277,0.29066334131798544,0.6152119954427084,0.9254313151041667
+rnaernie,random_untrained,rnaernie__random_untrained__seed0__n500.baseline,,0,,test_ood,0.22326029836135586,0.26846315284482447,0.5469523111979167,0.9099365234375
+rnafm,random_untrained,rnafm__random_untrained__seed0__n500.baseline,,0,,val,0.3801980580277933,0.364827481986186,0.8676961263020834,0.9669514973958333
+rnafm,random_untrained,rnafm__random_untrained__seed0__n500.baseline,,0,,test_ood,0.32679842159789996,0.29631092194373265,0.82957763671875,0.9578043619791666
+structrfm,random_untrained,structrfm__random_untrained__seed0__n500.baseline,,0,,val,0.39745728833317406,0.468597553539584,0.6870768229166666,0.9691569010416666
+structrfm,random_untrained,structrfm__random_untrained__seed0__n500.baseline,,0,,test_ood,0.3683231555911801,0.4258850631635904,0.6165283203125,0.9644775390625

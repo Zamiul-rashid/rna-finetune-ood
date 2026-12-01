@@ -1,0 +1,9 @@
+dataset,contrast,arm,metric,level,n_seeds_arm,n_seeds_reference,arm_lr,reference_lr,estimate,ci_low,ci_high,p_two_sided,role
+chanrg,check: registered frozen_last - full (must equal primary_contrasts.csv),frozen_last,ood_mean_f1,"seeds, then families",3,3,0.001,0.0001,0.061621755101033515,0.0001302747775738497,0.13984865224660292,0.0496,check
+chanrg,check: registered lp_ft - full (must equal primary_contrasts.csv),lp_ft,ood_mean_f1,"seeds, then families",3,3,0.0001,0.0001,0.007843086990569403,-0.0032026189005285475,0.01961922316777441,0.1358,check
+chanrg,frozen_last (selected) - full at 3e-5,frozen_last,ood_mean_f1,"seeds, then families",3,3,0.001,3e-05,-0.011097200072601343,-0.041466886041875824,0.025587392621930386,0.701,post hoc sensitivity (decisions.md D5); no Holm
+chanrg,lp_ft at 3e-5 - full at 3e-5,lp_ft,ood_mean_f1,"seeds, then families",3,3,3e-05,3e-05,0.002637858506781554,-0.01567264490646564,0.019944908139888296,0.6742,post hoc sensitivity (decisions.md D5); no Holm
+bprna,check: registered frozen_last - full (must equal primary_contrasts.csv),frozen_last,test_ood_f1,"seeds, then sequences",3,3,0.001,0.0001,0.11924564780000735,0.10791522519428871,0.13183014533679002,0.0,check
+bprna,check: registered lp_ft - full (must equal primary_contrasts.csv),lp_ft,test_ood_f1,"seeds, then sequences",3,3,0.0001,0.0001,0.03224571202026982,0.024052801104693395,0.04057998419888148,0.0,check
+bprna,frozen_last (selected) - full at 3e-5,frozen_last,test_ood_f1,"seeds, then sequences",3,3,0.001,3e-05,0.017916255646716284,0.009364642190124095,0.028839662339866345,0.0,post hoc sensitivity (decisions.md D5); no Holm
+bprna,lp_ft at 3e-5 - full at 3e-5,lp_ft,test_ood_f1,"seeds, then sequences",3,3,3e-05,3e-05,0.016291219347723596,0.012886771645314172,0.019659001256886546,0.0,post hoc sensitivity (decisions.md D5); no Holm
